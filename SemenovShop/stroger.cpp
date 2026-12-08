@@ -331,7 +331,7 @@ void ChangePrice()
 						{
 							std::wcout << nameArr[id] << L"\t" << priceArr[id] << L" ---->"
 								<< price << L"\n\n";
-							std::wcout << L"Подтвердить?\n1-Да\n2-Нет\n\n Ввод:";
+							std::wcout << L"Подтвердить?\n1-Да\n2-Нет\n\n Ввод: ";
 							GetLine(choose);
 							if (choose == L"1")
 							{

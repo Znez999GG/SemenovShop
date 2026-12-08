@@ -3,6 +3,7 @@
 
 void Start()
 {
+	srand(time(NULL));
 	while (true)
 	{
 		if (Login())
@@ -127,7 +128,7 @@ void SuperAdminMenu()
 		}
 		else if (choose == L"7")
 		{
-
+			ChangeAccaunt();
 		}
 		else if (choose == L"8")
 		{
