@@ -71,7 +71,6 @@ void ShowStorage(int mode)
 				<< L"\t\t" << countArr[i] << L"\t\t" << priceArr[i] << L"\n";
 		}
 		std::wcout << "\n";
-		system("pause");
 	}
 	else if (mode == 1)
 	{

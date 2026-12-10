@@ -1,5 +1,5 @@
 #include "AutoRization.hpp"
-
+#include "sellers.hpp"
 
 void Start()
 {
@@ -103,11 +103,11 @@ void SuperAdminMenu()
 		
 		if (choose == L"1")
 		{
-
+			Selling();
 		}
 		else if (choose == L"2")
 		{
-			ShowStorage();
+			ShowStorage(); system("pause");
 
 		}
 		else if (choose == L"3")

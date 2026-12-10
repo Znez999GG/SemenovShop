@@ -11,7 +11,7 @@
 void GetLine(std::wstring& str); 
 bool IsNumber(const std::wstring& str);
 bool IsNotSame(const std::wstring& chooseName, std::wstring* nameArr, size_t NameArrSize);
-
+int IsNotSame(const int& id, size_t* idArrCheck, size_t idArrSize);
 
 inline void Err()
 {

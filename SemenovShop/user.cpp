@@ -295,7 +295,7 @@ bool CheckLogin(const std::wstring& login)
 		}
 		if (!std::iswdigit(login[i]) && count < 5)
 		{
-			count++;
+			++count;
 		}
 	}
 	if (count >= 4)
